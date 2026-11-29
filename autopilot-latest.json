@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-11-29T12:35:05.418Z",
+  "generatedAt": "2026-11-29T22:39:20.999Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -7735,24 +7735,24 @@
       "h": "MEM",
       "an": "Los Angeles Lakers",
       "hn": "Memphis Grizzlies",
-      "as": 0,
-      "hs": 0,
+      "as": 67,
+      "hs": 50,
       "aq": [
-        null,
-        null,
-        null,
+        33,
+        25,
+        9,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        16,
+        24,
+        10,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910052",
@@ -7762,24 +7762,24 @@
       "h": "SA",
       "an": "Boston Celtics",
       "hn": "San Antonio Spurs",
-      "as": 0,
-      "hs": 0,
+      "as": 71,
+      "hs": 72,
       "aq": [
-        null,
-        null,
-        null,
+        28,
+        31,
+        12,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        24,
+        36,
+        12,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910053",
@@ -7789,24 +7789,24 @@
       "h": "UTAH",
       "an": "Phoenix Suns",
       "hn": "Utah Jazz",
-      "as": 0,
-      "hs": 0,
+      "as": 27,
+      "hs": 29,
       "aq": [
-        null,
+        27,
         null,
         null,
         null
       ],
       "hq": [
-        null,
+        29,
         null,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910054",
@@ -7816,24 +7816,24 @@
       "h": "CLE",
       "an": "Miami Heat",
       "hn": "Cleveland Cavaliers",
-      "as": 0,
-      "hs": 0,
+      "as": 96,
+      "hs": 95,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        36,
+        20,
+        32,
+        8
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        29,
+        29,
+        20,
+        17
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910055",
@@ -53369,10 +53369,10 @@
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 7,
-    "eligible": 17,
+    "gamesScanned": 0,
+    "eligible": 13,
     "h1PbpAdded": 0,
-    "recorded": 10,
+    "recorded": 0,
     "missing": [
       {
         "gameId": "401910061",
