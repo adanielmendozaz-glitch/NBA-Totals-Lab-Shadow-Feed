@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-04T23:13:24.254Z",
+  "generatedAt": "2026-12-05T04:43:43.823Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -1876,24 +1876,24 @@
       "h": "ATL",
       "an": "Philadelphia 76ers",
       "hn": "Atlanta Hawks",
-      "as": 0,
-      "hs": 0,
+      "as": 98,
+      "hs": 107,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        28,
+        31,
+        23,
+        16
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        28,
+        23,
+        26,
+        30
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401909451",
@@ -1903,24 +1903,24 @@
       "h": "DAL",
       "an": "San Antonio Spurs",
       "hn": "Dallas Mavericks",
-      "as": 0,
-      "hs": 0,
+      "as": 100,
+      "hs": 86,
       "aq": [
-        null,
-        null,
-        null,
+        34,
+        29,
+        37,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        33,
+        15,
+        38,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401909452",
@@ -54013,10 +54013,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 110,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401909450|FG",
@@ -54098,10 +54099,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 205,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401909451|H1",
@@ -58415,9 +58417,10 @@
         "runs": 20000,
         "registeredAt": "2026-12-04T05:34:15.152Z",
         "phase": "PROSPECTIVE",
-        "status": "PENDING",
-        "actual": null,
-        "margin": null
+        "status": "WIN",
+        "actual": 205,
+        "margin": 22.5,
+        "gradedAt": "2026-12-05T04:43:43.823Z"
       },
       "401909451|FG": {
         "avg": 0.5407500000000001,
@@ -59001,9 +59004,9 @@
   "advanced": {},
   "diagnostics": {
     "gamesScanned": 0,
-    "eligible": 4,
+    "eligible": 2,
     "h1PbpAdded": 0,
-    "recorded": 1,
+    "recorded": 0,
     "missing": [],
     "fetchErrors": []
   }
