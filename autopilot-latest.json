@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-05T14:16:33.889Z",
+  "generatedAt": "2026-12-06T03:54:29.754Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -1930,24 +1930,24 @@
       "h": "DET",
       "an": "Boston Celtics",
       "hn": "Detroit Pistons",
-      "as": 0,
-      "hs": 0,
+      "as": 117,
+      "hs": 103,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        25,
+        26,
+        38,
+        28
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        28,
+        31,
+        23,
+        21
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401909453",
@@ -1957,24 +1957,24 @@
       "h": "POR",
       "an": "Memphis Grizzlies",
       "hn": "Portland Trail Blazers",
-      "as": 0,
-      "hs": 0,
+      "as": 37,
+      "hs": 29,
       "aq": [
-        null,
-        null,
+        19,
+        18,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        23,
+        5,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401909834",
@@ -54546,10 +54546,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 220,
+      "y": 1,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401909453|H1",
@@ -54801,10 +54802,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 110,
+      "y": 1,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401937096|FG",
@@ -60050,7 +60052,7 @@
   "advanced": {},
   "diagnostics": {
     "gamesScanned": 0,
-    "eligible": 9,
+    "eligible": 7,
     "h1PbpAdded": 0,
     "recorded": 0,
     "missing": [
