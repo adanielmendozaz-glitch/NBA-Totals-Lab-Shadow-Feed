@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-08T05:25:54.451Z",
+  "generatedAt": "2026-12-09T02:39:11.124Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -8896,24 +8896,24 @@
       "h": "ATL",
       "an": "Boston Celtics",
       "hn": "Atlanta Hawks",
-      "as": 0,
-      "hs": 0,
+      "as": 111,
+      "hs": 97,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        32,
+        30,
+        27,
+        22
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        23,
+        22,
+        38,
+        14
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401937080",
@@ -56600,10 +56600,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 107,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401937079|FG",
@@ -56685,10 +56686,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 208,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401937080|H1",
@@ -62057,7 +62059,7 @@
   "advanced": {},
   "diagnostics": {
     "gamesScanned": 0,
-    "eligible": 2,
+    "eligible": 0,
     "h1PbpAdded": 0,
     "recorded": 0,
     "missing": [],
