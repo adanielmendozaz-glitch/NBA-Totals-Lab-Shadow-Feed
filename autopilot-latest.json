@@ -65276,10 +65276,10 @@
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 1,
+    "gamesScanned": 0,
     "eligible": 14,
     "h1PbpAdded": 0,
-    "recorded": 23,
+    "recorded": 0,
     "missing": [],
     "fetchErrors": []
   }
