@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-13T06:24:07.358Z",
+  "generatedAt": "2026-12-13T22:15:40.754Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -9139,24 +9139,24 @@
       "h": "BKN",
       "an": "Boston Celtics",
       "hn": "Brooklyn Nets",
-      "as": 0,
-      "hs": 0,
+      "as": 101,
+      "hs": 91,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        23,
+        24,
+        44,
+        10
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        29,
+        26,
+        22,
+        14
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910099",
@@ -9166,24 +9166,24 @@
       "h": "OKC",
       "an": "Toronto Raptors",
       "hn": "Oklahoma City Thunder",
-      "as": 0,
-      "hs": 0,
+      "as": 75,
+      "hs": 75,
       "aq": [
-        null,
-        null,
-        null,
+        26,
+        28,
+        21,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        27,
+        32,
+        16,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910100",
@@ -9193,24 +9193,24 @@
       "h": "IND",
       "an": "Detroit Pistons",
       "hn": "Indiana Pacers",
-      "as": 0,
-      "hs": 0,
+      "as": 11,
+      "hs": 8,
       "aq": [
-        null,
+        11,
         null,
         null,
         null
       ],
       "hq": [
-        null,
+        8,
         null,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910101",
@@ -68969,10 +68969,10 @@
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 11,
-    "eligible": 17,
+    "gamesScanned": 0,
+    "eligible": 14,
     "h1PbpAdded": 0,
-    "recorded": 12,
+    "recorded": 0,
     "missing": [
       {
         "gameId": "401910104",
