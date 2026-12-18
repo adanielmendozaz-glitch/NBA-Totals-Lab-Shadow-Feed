@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-17T23:52:41.503Z",
+  "generatedAt": "2026-12-18T05:12:47.945Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -10003,24 +10003,24 @@
       "h": "IND",
       "an": "Portland Trail Blazers",
       "hn": "Indiana Pacers",
-      "as": 0,
-      "hs": 0,
+      "as": 108,
+      "hs": 100,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        27,
+        35,
+        21,
+        25
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        16,
+        31,
+        25,
+        28
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910131",
@@ -10030,24 +10030,24 @@
       "h": "PHI",
       "an": "Dallas Mavericks",
       "hn": "Philadelphia 76ers",
-      "as": 0,
-      "hs": 0,
+      "as": 108,
+      "hs": 111,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        27,
+        28,
+        30,
+        23
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        25,
+        34,
+        29,
+        23
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910132",
@@ -10057,24 +10057,24 @@
       "h": "DEN",
       "an": "Atlanta Hawks",
       "hn": "Denver Nuggets",
-      "as": 0,
-      "hs": 0,
+      "as": 122,
+      "hs": 115,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        22,
+        34,
+        35,
+        31
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        36,
+        30,
+        25,
+        24
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910133",
@@ -10381,6 +10381,114 @@
       "h": "SA",
       "an": "Chicago Bulls",
       "hn": "San Antonio Spurs",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910145",
+      "day": "2026-12-19",
+      "tip": "2026-12-19T23:00Z",
+      "a": "POR",
+      "h": "CHA",
+      "an": "Portland Trail Blazers",
+      "hn": "Charlotte Hornets",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910146",
+      "day": "2026-12-19",
+      "tip": "2026-12-20T00:00Z",
+      "a": "ORL",
+      "h": "ATL",
+      "an": "Orlando Magic",
+      "hn": "Atlanta Hawks",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910147",
+      "day": "2026-12-19",
+      "tip": "2026-12-20T01:00Z",
+      "a": "CHI",
+      "h": "DAL",
+      "an": "Chicago Bulls",
+      "hn": "Dallas Mavericks",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910148",
+      "day": "2026-12-19",
+      "tip": "2026-12-20T02:00Z",
+      "a": "LAL",
+      "h": "DEN",
+      "an": "Los Angeles Lakers",
+      "hn": "Denver Nuggets",
       "as": 0,
       "hs": 0,
       "aq": [
@@ -68439,10 +68547,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 114,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910131|FG",
@@ -68524,10 +68633,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 219,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910132|FG",
@@ -68609,10 +68719,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 237,
+      "y": 1,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910130|H1",
@@ -68694,10 +68805,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 109,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910130|FG",
@@ -68779,10 +68891,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 208,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910132|H1",
@@ -68864,10 +68977,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 122,
+      "y": 1,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910133|FG",
@@ -69531,6 +69645,1026 @@
           "under": 0.4435,
           "mean": 226.40885,
           "sd": 19.326924009720134
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16873551128402745,
+        "markov": 0.16584059467883605,
+        "nb": 0.16617231858126402,
+        "biv": 0.16583808684483436,
+        "bootstrap": 0.16534194093735577,
+        "bayes": 0.16807154767368232
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910134|H1",
+      "gameId": "401910134",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T01:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.877,
+      "underOdds": 1.943,
+      "mu": 113.69324166666665,
+      "sd": 12.575971864059897,
+      "na": 25,
+      "nh": 26,
+      "line": 110.5,
+      "side": "OVER",
+      "p": 0.5986436995531357,
+      "rawP": {
+        "poisson": 0.5886,
+        "markov": 0.60525,
+        "nb": 0.6012,
+        "biv": 0.60625,
+        "bootstrap": 0.59925,
+        "bayes": 0.59155
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.5886,
+          "under": 0.4114,
+          "mean": 113.79545,
+          "sd": 13.461902142620794
+        },
+        "markov": {
+          "over": 0.60525,
+          "under": 0.39475,
+          "mean": 113.74265,
+          "sd": 11.801899041150124
+        },
+        "nb": {
+          "over": 0.6012,
+          "under": 0.3988,
+          "mean": 113.75665,
+          "sd": 12.30220430563166
+        },
+        "biv": {
+          "over": 0.60625,
+          "under": 0.39375,
+          "mean": 113.71995,
+          "sd": 12.121560213004841
+        },
+        "bootstrap": {
+          "over": 0.59925,
+          "under": 0.40075,
+          "mean": 113.5708,
+          "sd": 11.9760672743601
+        },
+        "bayes": {
+          "over": 0.59155,
+          "under": 0.40845,
+          "mean": 113.57395,
+          "sd": 13.792198207591868
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910135|H1",
+      "gameId": "401910135",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T00:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.862,
+      "underOdds": 1.943,
+      "mu": 111.49638333333336,
+      "sd": 12.282344261589026,
+      "na": 27,
+      "nh": 27,
+      "line": 112.5,
+      "side": "UNDER",
+      "p": 0.5350677700099635,
+      "rawP": {
+        "poisson": 0.53655,
+        "markov": 0.53135,
+        "nb": 0.53855,
+        "biv": 0.53095,
+        "bootstrap": 0.54405,
+        "bayes": 0.52905
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.46345,
+          "under": 0.53655,
+          "mean": 111.44875,
+          "sd": 13.108595402921644
+        },
+        "markov": {
+          "over": 0.46865,
+          "under": 0.53135,
+          "mean": 111.5756,
+          "sd": 11.617038548614776
+        },
+        "nb": {
+          "over": 0.46145,
+          "under": 0.53855,
+          "mean": 111.43485,
+          "sd": 12.173231102607948
+        },
+        "biv": {
+          "over": 0.46905,
+          "under": 0.53095,
+          "mean": 111.49445,
+          "sd": 11.809985994805379
+        },
+        "bootstrap": {
+          "over": 0.45595,
+          "under": 0.54405,
+          "mean": 111.5147,
+          "sd": 11.692103485258668
+        },
+        "bayes": {
+          "over": 0.47095,
+          "under": 0.52905,
+          "mean": 111.50995,
+          "sd": 13.293111035325747
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910136|H1",
+      "gameId": "401910136",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T00:30Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.909,
+      "underOdds": 1.909,
+      "mu": 110.38411666666667,
+      "sd": 12.076521442534712,
+      "na": 28,
+      "nh": 28,
+      "line": 108.5,
+      "side": "OVER",
+      "p": 0.5597310601763774,
+      "rawP": {
+        "poisson": 0.5518,
+        "markov": 0.56475,
+        "nb": 0.5551,
+        "biv": 0.566,
+        "bootstrap": 0.55475,
+        "bayes": 0.566
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.5518,
+          "under": 0.4482,
+          "mean": 110.33,
+          "sd": 13.046252335441018
+        },
+        "markov": {
+          "over": 0.56475,
+          "under": 0.43525,
+          "mean": 110.462,
+          "sd": 11.55314485324236
+        },
+        "nb": {
+          "over": 0.5551,
+          "under": 0.4449,
+          "mean": 110.23745,
+          "sd": 11.757230434821828
+        },
+        "biv": {
+          "over": 0.566,
+          "under": 0.434,
+          "mean": 110.35955,
+          "sd": 11.427015086955164
+        },
+        "bootstrap": {
+          "over": 0.55475,
+          "under": 0.44525,
+          "mean": 110.3743,
+          "sd": 11.818713953303021
+        },
+        "bayes": {
+          "over": 0.566,
+          "under": 0.434,
+          "mean": 110.5414,
+          "sd": 12.856771991444889
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910137|H1",
+      "gameId": "401910137",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T00:30Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.893,
+      "underOdds": 1.926,
+      "mu": 112.68239166666666,
+      "sd": 13.026459688008691,
+      "na": 25,
+      "nh": 26,
+      "line": 110.5,
+      "side": "OVER",
+      "p": 0.5627908089699448,
+      "rawP": {
+        "poisson": 0.5582,
+        "markov": 0.5713,
+        "nb": 0.56115,
+        "biv": 0.56735,
+        "bootstrap": 0.5544,
+        "bayes": 0.56435
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.5582,
+          "under": 0.4418,
+          "mean": 112.611,
+          "sd": 13.404789405283443
+        },
+        "markov": {
+          "over": 0.5713,
+          "under": 0.4287,
+          "mean": 112.7033,
+          "sd": 11.615888649173638
+        },
+        "nb": {
+          "over": 0.56115,
+          "under": 0.43885,
+          "mean": 112.6423,
+          "sd": 13.0778305047129
+        },
+        "biv": {
+          "over": 0.56735,
+          "under": 0.43265,
+          "mean": 112.7295,
+          "sd": 12.723605218254757
+        },
+        "bootstrap": {
+          "over": 0.5544,
+          "under": 0.4456,
+          "mean": 112.67045,
+          "sd": 12.790502210527121
+        },
+        "bayes": {
+          "over": 0.56435,
+          "under": 0.43565,
+          "mean": 112.7378,
+          "sd": 14.546142140100294
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910138|H1",
+      "gameId": "401910138",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T00:30Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.862,
+      "underOdds": 1.962,
+      "mu": 111.04369166666667,
+      "sd": 12.324459416548661,
+      "na": 27,
+      "nh": 26,
+      "line": 107.5,
+      "side": "OVER",
+      "p": 0.6120734069664227,
+      "rawP": {
+        "poisson": 0.6048,
+        "markov": 0.6187,
+        "nb": 0.61255,
+        "biv": 0.61445,
+        "bootstrap": 0.61665,
+        "bayes": 0.6055
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.6048,
+          "under": 0.3952,
+          "mean": 111.2021,
+          "sd": 13.12165597742907
+        },
+        "markov": {
+          "over": 0.6187,
+          "under": 0.3813,
+          "mean": 111.0185,
+          "sd": 11.624932591202358
+        },
+        "nb": {
+          "over": 0.61255,
+          "under": 0.38745,
+          "mean": 111.0704,
+          "sd": 12.121272368856253
+        },
+        "biv": {
+          "over": 0.61445,
+          "under": 0.38555,
+          "mean": 110.9491,
+          "sd": 11.832557170366815
+        },
+        "bootstrap": {
+          "over": 0.61665,
+          "under": 0.38335,
+          "mean": 111.00085,
+          "sd": 11.902510209090357
+        },
+        "bayes": {
+          "over": 0.6055,
+          "under": 0.3945,
+          "mean": 111.0212,
+          "sd": 13.343828182347123
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910139|H1",
+      "gameId": "401910139",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T00:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.943,
+      "underOdds": 1.877,
+      "mu": 110.53339166666667,
+      "sd": 11.778997605056269,
+      "na": 26,
+      "nh": 26,
+      "line": 108.5,
+      "side": "OVER",
+      "p": 0.5669573427728599,
+      "rawP": {
+        "poisson": 0.55195,
+        "markov": 0.5746,
+        "nb": 0.5678,
+        "biv": 0.5718,
+        "bootstrap": 0.5662,
+        "bayes": 0.56955
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.55195,
+          "under": 0.44805,
+          "mean": 110.4218,
+          "sd": 13.092321595500081
+        },
+        "markov": {
+          "over": 0.5746,
+          "under": 0.4254,
+          "mean": 110.6698,
+          "sd": 11.468812840045846
+        },
+        "nb": {
+          "over": 0.5678,
+          "under": 0.4322,
+          "mean": 110.4677,
+          "sd": 11.307004762977732
+        },
+        "biv": {
+          "over": 0.5718,
+          "under": 0.4282,
+          "mean": 110.5152,
+          "sd": 11.17094306493421
+        },
+        "bootstrap": {
+          "over": 0.5662,
+          "under": 0.4338,
+          "mean": 110.49455,
+          "sd": 11.198177097077004
+        },
+        "bayes": {
+          "over": 0.56955,
+          "under": 0.43045,
+          "mean": 110.6313,
+          "sd": 12.436726269802731
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910139|FG",
+      "gameId": "401910139",
+      "market": "FG",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T00:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.943,
+      "underOdds": 1.877,
+      "mu": 225.22868333333335,
+      "sd": 18.719099797584843,
+      "na": 26,
+      "nh": 26,
+      "line": 223.5,
+      "side": "OVER",
+      "p": 0.5368011971521321,
+      "rawP": {
+        "poisson": 0.5256,
+        "markov": 0.5441,
+        "nb": 0.5316,
+        "biv": 0.54295,
+        "bootstrap": 0.54165,
+        "bayes": 0.53515
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.5256,
+          "under": 0.4744,
+          "mean": 225.0966,
+          "sd": 21.762770238184455
+        },
+        "markov": {
+          "over": 0.5441,
+          "under": 0.4559,
+          "mean": 225.3072,
+          "sd": 16.349979454421295
+        },
+        "nb": {
+          "over": 0.5316,
+          "under": 0.4684,
+          "mean": 225.1454,
+          "sd": 18.09984692863461
+        },
+        "biv": {
+          "over": 0.54295,
+          "under": 0.45705,
+          "mean": 225.24145,
+          "sd": 17.74902678733401
+        },
+        "bootstrap": {
+          "over": 0.54165,
+          "under": 0.45835,
+          "mean": 225.3513,
+          "sd": 18.462691794806137
+        },
+        "bayes": {
+          "over": 0.53515,
+          "under": 0.46485,
+          "mean": 225.23015,
+          "sd": 19.890283582128564
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16873551128402745,
+        "markov": 0.16584059467883605,
+        "nb": 0.16617231858126402,
+        "biv": 0.16583808684483436,
+        "bootstrap": 0.16534194093735577,
+        "bayes": 0.16807154767368232
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910141|H1",
+      "gameId": "401910141",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T01:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.847,
+      "underOdds": 1.962,
+      "mu": 111.85078333333333,
+      "sd": 12.166504127984105,
+      "na": 26,
+      "nh": 28,
+      "line": 116.5,
+      "side": "UNDER",
+      "p": 0.6509630771773071,
+      "rawP": {
+        "poisson": 0.63945,
+        "markov": 0.65615,
+        "nb": 0.66115,
+        "biv": 0.6538,
+        "bootstrap": 0.65415,
+        "bayes": 0.64135
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.36055,
+          "under": 0.63945,
+          "mean": 111.9824,
+          "sd": 13.125592948129961
+        },
+        "markov": {
+          "over": 0.34385,
+          "under": 0.65615,
+          "mean": 111.84535,
+          "sd": 11.396272784445825
+        },
+        "nb": {
+          "over": 0.33885,
+          "under": 0.66115,
+          "mean": 111.70455,
+          "sd": 12.047711786787634
+        },
+        "biv": {
+          "over": 0.3462,
+          "under": 0.6538,
+          "mean": 111.836,
+          "sd": 11.729791302491245
+        },
+        "bootstrap": {
+          "over": 0.34585,
+          "under": 0.65415,
+          "mean": 111.91475,
+          "sd": 11.398192068810753
+        },
+        "bayes": {
+          "over": 0.35865,
+          "under": 0.64135,
+          "mean": 111.82165,
+          "sd": 13.301463877239215
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910141|FG",
+      "gameId": "401910141",
+      "market": "FG",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T01:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.952,
+      "underOdds": 1.87,
+      "mu": 228.77585833333333,
+      "sd": 17.870140710294333,
+      "na": 26,
+      "nh": 28,
+      "line": 227.5,
+      "side": "OVER",
+      "p": 0.527779225330799,
+      "rawP": {
+        "poisson": 0.52195,
+        "markov": 0.5278,
+        "nb": 0.5275,
+        "biv": 0.5233,
+        "bootstrap": 0.5348,
+        "bayes": 0.5314
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.52195,
+          "under": 0.47805,
+          "mean": 228.8691,
+          "sd": 21.936977120606194
+        },
+        "markov": {
+          "over": 0.5278,
+          "under": 0.4722,
+          "mean": 228.7417,
+          "sd": 16.28886064493144
+        },
+        "nb": {
+          "over": 0.5275,
+          "under": 0.4725,
+          "mean": 228.80905,
+          "sd": 17.06522159532343
+        },
+        "biv": {
+          "over": 0.5233,
+          "under": 0.4767,
+          "mean": 228.53925,
+          "sd": 16.725616862689865
+        },
+        "bootstrap": {
+          "over": 0.5348,
+          "under": 0.4652,
+          "mean": 228.8133,
+          "sd": 16.340334853056135
+        },
+        "bayes": {
+          "over": 0.5314,
+          "under": 0.4686,
+          "mean": 228.88275,
+          "sd": 18.863833185158935
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16873551128402745,
+        "markov": 0.16584059467883605,
+        "nb": 0.16617231858126402,
+        "biv": 0.16583808684483436,
+        "bootstrap": 0.16534194093735577,
+        "bayes": 0.16807154767368232
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910143|FG",
+      "gameId": "401910143",
+      "market": "FG",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T01:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.893,
+      "underOdds": 1.926,
+      "mu": 228.89905833333333,
+      "sd": 17.570049952735634,
+      "na": 25,
+      "nh": 28,
+      "line": 232.5,
+      "side": "UNDER",
+      "p": 0.5826252670015941,
+      "rawP": {
+        "poisson": 0.5697,
+        "markov": 0.58275,
+        "nb": 0.5865,
+        "biv": 0.5852,
+        "bootstrap": 0.59295,
+        "bayes": 0.57895
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.4303,
+          "under": 0.5697,
+          "mean": 228.77555,
+          "sd": 22.235806083825654
+        },
+        "markov": {
+          "over": 0.41725,
+          "under": 0.58275,
+          "mean": 229.0763,
+          "sd": 16.536649549107363
+        },
+        "nb": {
+          "over": 0.4135,
+          "under": 0.5865,
+          "mean": 228.8236,
+          "sd": 16.890194878686273
+        },
+        "biv": {
+          "over": 0.4148,
+          "under": 0.5852,
+          "mean": 228.9935,
+          "sd": 16.442309988258945
+        },
+        "bootstrap": {
+          "over": 0.40705,
+          "under": 0.59295,
+          "mean": 228.86985,
+          "sd": 14.751274893292713
+        },
+        "bayes": {
+          "over": 0.42105,
+          "under": 0.57895,
+          "mean": 228.85555,
+          "sd": 18.564064323242864
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16873551128402745,
+        "markov": 0.16584059467883605,
+        "nb": 0.16617231858126402,
+        "biv": 0.16583808684483436,
+        "bootstrap": 0.16534194093735577,
+        "bayes": 0.16807154767368232
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910144|H1",
+      "gameId": "401910144",
+      "market": "H1",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T01:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.909,
+      "underOdds": 1.909,
+      "mu": 115.63785,
+      "sd": 12.85386489327229,
+      "na": 26,
+      "nh": 29,
+      "line": 109.5,
+      "side": "OVER",
+      "p": 0.6838096352850087,
+      "rawP": {
+        "poisson": 0.67275,
+        "markov": 0.696,
+        "nb": 0.68095,
+        "biv": 0.69025,
+        "bootstrap": 0.6928,
+        "bayes": 0.6705
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.67275,
+          "under": 0.32725,
+          "mean": 115.618,
+          "sd": 13.537853448756273
+        },
+        "markov": {
+          "over": 0.696,
+          "under": 0.304,
+          "mean": 115.70165,
+          "sd": 11.98078199774536
+        },
+        "nb": {
+          "over": 0.68095,
+          "under": 0.31905,
+          "mean": 115.59935,
+          "sd": 12.746424187884937
+        },
+        "biv": {
+          "over": 0.69025,
+          "under": 0.30975,
+          "mean": 115.6083,
+          "sd": 12.425959564959141
+        },
+        "bootstrap": {
+          "over": 0.6928,
+          "under": 0.3072,
+          "mean": 115.6946,
+          "sd": 12.336467518702515
+        },
+        "bayes": {
+          "over": 0.6705,
+          "under": 0.3295,
+          "mean": 115.6052,
+          "sd": 14.095702641585506
+        }
+      },
+      "weightHistorySnapshot": {
+        "poisson": 0.16814920328120175,
+        "markov": 0.1661138397000961,
+        "nb": 0.16653788535385652,
+        "biv": 0.16564459322087227,
+        "bootstrap": 0.16518363440419903,
+        "bayes": 0.1683708440397743
+      },
+      "simulationsPerMotor": 20000,
+      "intelSnapshot": null,
+      "officialInjurySnapshot": null,
+      "status": "PENDING",
+      "actual": null,
+      "y": null,
+      "official": true
+    },
+    {
+      "id": "401910144|FG",
+      "gameId": "401910144",
+      "market": "FG",
+      "createdAt": "2026-12-18T05:12:47.945Z",
+      "gameTip": "2026-12-19T01:00Z",
+      "source": "REMOTE_PREMATCH",
+      "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+      "intelligenceMethod": "POINTS_BASELINE",
+      "intelligenceHalfSample": 0,
+      "injuryPointsAdjustment": 0,
+      "book": "fanduel",
+      "quoteSource": "HOOPS_API",
+      "quoteAt": "2026-12-18T05:05:05Z",
+      "overOdds": 1.952,
+      "underOdds": 1.87,
+      "mu": 227.63373333333334,
+      "sd": 18.59775784500621,
+      "na": 26,
+      "nh": 29,
+      "line": 226.5,
+      "side": "OVER",
+      "p": 0.5248122089703345,
+      "rawP": {
+        "poisson": 0.51655,
+        "markov": 0.5248,
+        "nb": 0.5258,
+        "biv": 0.52195,
+        "bootstrap": 0.53535,
+        "bayes": 0.5246
+      },
+      "modelProbs": {
+        "poisson": {
+          "over": 0.51655,
+          "under": 0.48345,
+          "mean": 227.59395,
+          "sd": 22.049468778124613
+        },
+        "markov": {
+          "over": 0.5248,
+          "under": 0.4752,
+          "mean": 227.7707,
+          "sd": 16.970277590835057
+        },
+        "nb": {
+          "over": 0.5258,
+          "under": 0.4742,
+          "mean": 227.779,
+          "sd": 17.84872989879113
+        },
+        "biv": {
+          "over": 0.52195,
+          "under": 0.47805,
+          "mean": 227.4163,
+          "sd": 17.512598159896235
+        },
+        "bootstrap": {
+          "over": 0.53535,
+          "under": 0.46465,
+          "mean": 227.7588,
+          "sd": 17.408969600754567
+        },
+        "bayes": {
+          "over": 0.5246,
+          "under": 0.4754,
+          "mean": 227.48365,
+          "sd": 19.796503041635656
         }
       },
       "weightHistorySnapshot": {
@@ -75693,9 +76827,10 @@
         "runs": 20000,
         "registeredAt": "2026-12-17T03:13:38.769Z",
         "phase": "PROSPECTIVE",
-        "status": "PENDING",
-        "actual": null,
-        "margin": null
+        "status": "LOSS",
+        "actual": 219,
+        "margin": -4.5,
+        "gradedAt": "2026-12-18T05:12:47.945Z"
       },
       "401910132|FG": {
         "avg": 0.57865,
@@ -75760,9 +76895,10 @@
         "runs": 20000,
         "registeredAt": "2026-12-17T10:32:29.871Z",
         "phase": "PROSPECTIVE",
-        "status": "PENDING",
-        "actual": null,
-        "margin": null
+        "status": "WIN",
+        "actual": 208,
+        "margin": 18.5,
+        "gradedAt": "2026-12-18T05:12:47.945Z"
       },
       "401910133|FG": {
         "avg": 0.6214999999999999,
@@ -76029,6 +77165,144 @@
         "registeredAt": "2026-12-17T23:52:41.503Z",
         "phase": "PROSPECTIVE",
         "status": "NO_MATCH",
+        "actual": null,
+        "margin": null
+      },
+      "401910139|FG": {
+        "avg": 0.5384,
+        "agree": true,
+        "rules": [
+          "BB-FG-02",
+          "BB-FG-02 OVER",
+          "BB-FG-02-O18"
+        ],
+        "side": "OVER",
+        "bootstrap": 0.54165,
+        "bayes": 0.53515,
+        "sd": 18.462691794806137,
+        "delta": 0.00649999999999995,
+        "bootstrapSide": "OVER",
+        "bayesSide": "OVER",
+        "id": "401910139|FG",
+        "gameId": "401910139",
+        "market": "FG",
+        "day": "2026-12-18",
+        "teams": "GS @ TOR",
+        "tip": "2026-12-19T00:00Z",
+        "line": 223.5,
+        "mean": 225.3513,
+        "odds": 1.943,
+        "source": "REMOTE_PREMATCH",
+        "createdAt": "2026-12-18T05:12:47.945Z",
+        "quoteAt": "2026-12-18T05:05:05Z",
+        "book": "fanduel",
+        "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+        "runs": 20000,
+        "registeredAt": "2026-12-18T05:12:47.945Z",
+        "phase": "PROSPECTIVE",
+        "status": "PENDING",
+        "actual": null,
+        "margin": null
+      },
+      "401910141|FG": {
+        "avg": 0.5331,
+        "agree": true,
+        "rules": [
+          "BB-FG-02",
+          "BB-FG-02 OVER"
+        ],
+        "side": "OVER",
+        "bootstrap": 0.5348,
+        "bayes": 0.5314,
+        "sd": 16.340334853056135,
+        "delta": 0.0034000000000000696,
+        "bootstrapSide": "OVER",
+        "bayesSide": "OVER",
+        "id": "401910141|FG",
+        "gameId": "401910141",
+        "market": "FG",
+        "day": "2026-12-18",
+        "teams": "PHX @ MIL",
+        "tip": "2026-12-19T01:00Z",
+        "line": 227.5,
+        "mean": 228.8133,
+        "odds": 1.952,
+        "source": "REMOTE_PREMATCH",
+        "createdAt": "2026-12-18T05:12:47.945Z",
+        "quoteAt": "2026-12-18T05:05:05Z",
+        "book": "fanduel",
+        "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+        "runs": 20000,
+        "registeredAt": "2026-12-18T05:12:47.945Z",
+        "phase": "PROSPECTIVE",
+        "status": "PENDING",
+        "actual": null,
+        "margin": null
+      },
+      "401910143|FG": {
+        "avg": 0.58595,
+        "agree": true,
+        "rules": [],
+        "side": "UNDER",
+        "bootstrap": 0.59295,
+        "bayes": 0.57895,
+        "sd": 14.751274893292713,
+        "delta": 0.014000000000000012,
+        "bootstrapSide": "UNDER",
+        "bayesSide": "UNDER",
+        "id": "401910143|FG",
+        "gameId": "401910143",
+        "market": "FG",
+        "day": "2026-12-18",
+        "teams": "SAC @ NO",
+        "tip": "2026-12-19T01:00Z",
+        "line": 232.5,
+        "mean": 228.86985,
+        "odds": 1.926,
+        "source": "REMOTE_PREMATCH",
+        "createdAt": "2026-12-18T05:12:47.945Z",
+        "quoteAt": "2026-12-18T05:05:05Z",
+        "book": "fanduel",
+        "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+        "runs": 20000,
+        "registeredAt": "2026-12-18T05:12:47.945Z",
+        "phase": "PROSPECTIVE",
+        "status": "NO_MATCH",
+        "actual": null,
+        "margin": null
+      },
+      "401910144|FG": {
+        "avg": 0.529975,
+        "agree": true,
+        "rules": [
+          "BB-FG-02",
+          "BB-FG-02 OVER"
+        ],
+        "side": "OVER",
+        "bootstrap": 0.53535,
+        "bayes": 0.5246,
+        "sd": 17.408969600754567,
+        "delta": 0.010750000000000037,
+        "bootstrapSide": "OVER",
+        "bayesSide": "OVER",
+        "id": "401910144|FG",
+        "gameId": "401910144",
+        "market": "FG",
+        "day": "2026-12-18",
+        "teams": "CHI @ SA",
+        "tip": "2026-12-19T01:00Z",
+        "line": 226.5,
+        "mean": 227.7588,
+        "odds": 1.952,
+        "source": "REMOTE_PREMATCH",
+        "createdAt": "2026-12-18T05:12:47.945Z",
+        "quoteAt": "2026-12-18T05:05:05Z",
+        "book": "fanduel",
+        "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
+        "runs": 20000,
+        "registeredAt": "2026-12-18T05:12:47.945Z",
+        "phase": "PROSPECTIVE",
+        "status": "PENDING",
         "actual": null,
         "margin": null
       }
@@ -76853,10 +78127,10 @@
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 0,
-    "eligible": 15,
+    "gamesScanned": 4,
+    "eligible": 16,
     "h1PbpAdded": 0,
-    "recorded": 5,
+    "recorded": 12,
     "missing": [
       {
         "gameId": "401910133",
@@ -76864,53 +78138,8 @@
         "reason": "NO_VERIFIED_LINE"
       },
       {
-        "gameId": "401910134",
-        "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910135",
-        "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910136",
-        "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910137",
-        "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910138",
-        "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910139",
-        "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910139",
-        "market": "FG",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
         "gameId": "401910140",
         "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910141",
-        "market": "H1",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910141",
-        "market": "FG",
         "reason": "NO_VERIFIED_LINE"
       },
       {
@@ -76924,17 +78153,42 @@
         "reason": "NO_VERIFIED_LINE"
       },
       {
-        "gameId": "401910143",
-        "market": "FG",
-        "reason": "NO_VERIFIED_LINE"
-      },
-      {
-        "gameId": "401910144",
+        "gameId": "401910145",
         "market": "H1",
         "reason": "NO_VERIFIED_LINE"
       },
       {
-        "gameId": "401910144",
+        "gameId": "401910145",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910146",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910146",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910147",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910147",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910148",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910148",
         "market": "FG",
         "reason": "NO_VERIFIED_LINE"
       }
