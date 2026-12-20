@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-20T08:00:22.021Z",
+  "generatedAt": "2026-12-20T23:28:27.689Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -10516,24 +10516,24 @@
       "h": "BKN",
       "an": "Washington Wizards",
       "hn": "Brooklyn Nets",
-      "as": 0,
-      "hs": 0,
+      "as": 102,
+      "hs": 105,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        33,
+        16,
+        26,
+        27
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        28,
+        23,
+        28,
+        26
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910150",
@@ -10543,24 +10543,24 @@
       "h": "TOR",
       "an": "Houston Rockets",
       "hn": "Toronto Raptors",
-      "as": 0,
-      "hs": 0,
+      "as": 106,
+      "hs": 108,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        32,
+        27,
+        20,
+        27
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        29,
+        22,
+        31,
+        26
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910151",
@@ -10570,24 +10570,24 @@
       "h": "MEM",
       "an": "Phoenix Suns",
       "hn": "Memphis Grizzlies",
-      "as": 0,
-      "hs": 0,
+      "as": 105,
+      "hs": 96,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        22,
+        26,
+        34,
+        23
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        23,
+        26,
+        25,
+        22
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910152",
@@ -10597,24 +10597,24 @@
       "h": "CLE",
       "an": "Utah Jazz",
       "hn": "Cleveland Cavaliers",
-      "as": 0,
-      "hs": 0,
+      "as": 20,
+      "hs": 17,
       "aq": [
-        null,
+        20,
         null,
         null,
         null
       ],
       "hq": [
-        null,
+        16,
         null,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910153",
@@ -10624,24 +10624,24 @@
       "h": "MIA",
       "an": "Sacramento Kings",
       "hn": "Miami Heat",
-      "as": 0,
-      "hs": 0,
+      "as": 19,
+      "hs": 30,
       "aq": [
-        null,
+        19,
         null,
         null,
         null
       ],
       "hq": [
-        null,
+        30,
         null,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910154",
@@ -72355,10 +72355,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 214,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910151|FG",
@@ -72440,10 +72441,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 201,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910152|FG",
@@ -72780,10 +72782,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 100,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910149|FG",
@@ -72865,10 +72868,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 207,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910150|H1",
@@ -72950,10 +72954,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 110,
+      "y": 1,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910151|H1",
@@ -73035,10 +73040,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 97,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910152|H1",
@@ -80936,9 +80942,10 @@
         "runs": 20000,
         "registeredAt": "2026-12-20T08:00:22.021Z",
         "phase": "PROSPECTIVE",
-        "status": "PENDING",
-        "actual": null,
-        "margin": null
+        "status": "LOSS",
+        "actual": 207,
+        "margin": -16.5,
+        "gradedAt": "2026-12-20T23:28:27.689Z"
       },
       "401910154|FG": {
         "avg": 0.503675,
@@ -81894,7 +81901,7 @@
   "advanced": {},
   "diagnostics": {
     "gamesScanned": 0,
-    "eligible": 20,
+    "eligible": 15,
     "h1PbpAdded": 0,
     "recorded": 0,
     "missing": [
