@@ -90276,10 +90276,10 @@
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 5,
+    "gamesScanned": 0,
     "eligible": 5,
     "h1PbpAdded": 0,
-    "recorded": 10,
+    "recorded": 0,
     "missing": [],
     "fetchErrors": []
   }
