@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-23T08:43:25.286Z",
+  "generatedAt": "2026-12-24T01:54:00.861Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -11137,24 +11137,24 @@
       "h": "ATL",
       "an": "Detroit Pistons",
       "hn": "Atlanta Hawks",
-      "as": 0,
-      "hs": 0,
+      "as": 84,
+      "hs": 109,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        36,
+        29,
+        19,
+        0
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        39,
+        41,
+        28,
+        1
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910173",
@@ -11164,24 +11164,24 @@
       "h": "ORL",
       "an": "Charlotte Hornets",
       "hn": "Orlando Magic",
-      "as": 0,
-      "hs": 0,
+      "as": 99,
+      "hs": 85,
       "aq": [
-        null,
-        null,
-        null,
+        31,
+        29,
+        39,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        30,
+        25,
+        30,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910174",
@@ -11191,24 +11191,24 @@
       "h": "WSH",
       "an": "Cleveland Cavaliers",
       "hn": "Washington Wizards",
-      "as": 0,
-      "hs": 0,
+      "as": 96,
+      "hs": 89,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        40,
+        29,
+        27,
+        0
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        25,
+        36,
+        28,
+        0
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910175",
@@ -11218,24 +11218,24 @@
       "h": "BOS",
       "an": "Portland Trail Blazers",
       "hn": "Boston Celtics",
-      "as": 0,
-      "hs": 0,
+      "as": 53,
+      "hs": 44,
       "aq": [
-        null,
-        null,
-        null,
+        31,
+        20,
+        2,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        29,
+        11,
+        4,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910176",
@@ -11245,24 +11245,24 @@
       "h": "BKN",
       "an": "San Antonio Spurs",
       "hn": "Brooklyn Nets",
-      "as": 0,
-      "hs": 0,
+      "as": 44,
+      "hs": 36,
       "aq": [
-        null,
-        null,
+        9,
+        35,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        21,
+        15,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910177",
@@ -11272,24 +11272,24 @@
       "h": "MIA",
       "an": "Chicago Bulls",
       "hn": "Miami Heat",
-      "as": 0,
-      "hs": 0,
+      "as": 64,
+      "hs": 58,
       "aq": [
-        null,
-        null,
-        null,
+        26,
+        38,
+        0,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        24,
+        31,
+        3,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910178",
@@ -11299,24 +11299,24 @@
       "h": "NY",
       "an": "Utah Jazz",
       "hn": "New York Knicks",
-      "as": 0,
-      "hs": 0,
+      "as": 74,
+      "hs": 66,
       "aq": [
-        null,
-        null,
-        null,
+        30,
+        35,
+        9,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        23,
+        36,
+        9,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910179",
@@ -11326,24 +11326,24 @@
       "h": "PHI",
       "an": "Houston Rockets",
       "hn": "Philadelphia 76ers",
-      "as": 0,
-      "hs": 0,
+      "as": 65,
+      "hs": 47,
       "aq": [
-        null,
-        null,
+        27,
+        38,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        20,
+        27,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910180",
@@ -11353,24 +11353,24 @@
       "h": "MEM",
       "an": "Toronto Raptors",
       "hn": "Memphis Grizzlies",
-      "as": 0,
-      "hs": 0,
+      "as": 33,
+      "hs": 52,
       "aq": [
-        null,
-        null,
+        28,
+        5,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        41,
+        11,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910181",
@@ -11380,24 +11380,24 @@
       "h": "MIL",
       "an": "Minnesota Timberwolves",
       "hn": "Milwaukee Bucks",
-      "as": 0,
-      "hs": 0,
+      "as": 40,
+      "hs": 43,
       "aq": [
-        null,
-        null,
+        28,
+        12,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        31,
+        12,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910182",
@@ -11407,24 +11407,24 @@
       "h": "NO",
       "an": "Oklahoma City Thunder",
       "hn": "New Orleans Pelicans",
-      "as": 0,
-      "hs": 0,
+      "as": 48,
+      "hs": 45,
       "aq": [
-        null,
-        null,
+        30,
+        18,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        28,
+        17,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910183",
@@ -88975,7 +88975,7 @@
   "advanced": {},
   "diagnostics": {
     "gamesScanned": 0,
-    "eligible": 15,
+    "eligible": 4,
     "h1PbpAdded": 0,
     "recorded": 0,
     "missing": [],
