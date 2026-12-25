@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-24T08:46:05.932Z",
+  "generatedAt": "2026-12-25T08:56:56.157Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -11668,6 +11668,222 @@
       "live": false,
       "phase": 2,
       "state": "post"
+    },
+    {
+      "id": "401910187",
+      "day": "2026-12-26",
+      "tip": "2026-12-26T18:00Z",
+      "a": "POR",
+      "h": "WSH",
+      "an": "Portland Trail Blazers",
+      "hn": "Washington Wizards",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910188",
+      "day": "2026-12-26",
+      "tip": "2026-12-26T20:30Z",
+      "a": "CHA",
+      "h": "ATL",
+      "an": "Charlotte Hornets",
+      "hn": "Atlanta Hawks",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910189",
+      "day": "2026-12-26",
+      "tip": "2026-12-26T22:00Z",
+      "a": "IND",
+      "h": "UTAH",
+      "an": "Indiana Pacers",
+      "hn": "Utah Jazz",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910190",
+      "day": "2026-12-26",
+      "tip": "2026-12-26T23:00Z",
+      "a": "NO",
+      "h": "BKN",
+      "an": "New Orleans Pelicans",
+      "hn": "Brooklyn Nets",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910191",
+      "day": "2026-12-26",
+      "tip": "2026-12-27T00:00Z",
+      "a": "TOR",
+      "h": "ORL",
+      "an": "Toronto Raptors",
+      "hn": "Orlando Magic",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910192",
+      "day": "2026-12-26",
+      "tip": "2026-12-27T01:00Z",
+      "a": "DET",
+      "h": "CHI",
+      "an": "Detroit Pistons",
+      "hn": "Chicago Bulls",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910193",
+      "day": "2026-12-26",
+      "tip": "2026-12-27T01:00Z",
+      "a": "PHX",
+      "h": "DAL",
+      "an": "Phoenix Suns",
+      "hn": "Dallas Mavericks",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
+    },
+    {
+      "id": "401910194",
+      "day": "2026-12-26",
+      "tip": "2026-12-27T03:30Z",
+      "a": "MEM",
+      "h": "LAC",
+      "an": "Memphis Grizzlies",
+      "hn": "LA Clippers",
+      "as": 0,
+      "hs": 0,
+      "aq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hq": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "final": false,
+      "live": false,
+      "phase": 2,
+      "state": "pre"
     },
     {
       "id": "401937079",
@@ -90276,11 +90492,92 @@
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 0,
-    "eligible": 5,
+    "gamesScanned": 8,
+    "eligible": 13,
     "h1PbpAdded": 0,
     "recorded": 0,
-    "missing": [],
+    "missing": [
+      {
+        "gameId": "401910187",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910187",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910188",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910188",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910189",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910189",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910190",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910190",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910191",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910191",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910192",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910192",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910193",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910193",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910194",
+        "market": "H1",
+        "reason": "NO_VERIFIED_LINE"
+      },
+      {
+        "gameId": "401910194",
+        "market": "FG",
+        "reason": "NO_VERIFIED_LINE"
+      }
+    ],
     "fetchErrors": []
   }
 }
