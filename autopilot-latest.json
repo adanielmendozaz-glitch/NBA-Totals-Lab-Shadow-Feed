@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-25T08:56:56.157Z",
+  "generatedAt": "2026-12-25T21:17:46.330Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -256,24 +256,24 @@
       "h": "NY",
       "an": "San Antonio Spurs",
       "hn": "New York Knicks",
-      "as": 0,
-      "hs": 0,
+      "as": 93,
+      "hs": 91,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        21,
+        33,
+        14,
+        25
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        18,
+        24,
+        19,
+        30
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401909098",
@@ -283,24 +283,24 @@
       "h": "BOS",
       "an": "Miami Heat",
       "hn": "Boston Celtics",
-      "as": 0,
-      "hs": 0,
+      "as": 41,
+      "hs": 73,
       "aq": [
-        null,
-        null,
-        null,
+        24,
+        17,
+        1,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        33,
+        27,
+        13,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401909099",
@@ -79728,10 +79728,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 96,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401909097|FG",
@@ -79813,10 +79814,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 184,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401909098|H1",
@@ -90452,8 +90454,9 @@
           "yUnder": 0.522,
           "bSd": 12.067692405758418
         },
-        "status": "PENDING",
-        "actual": null
+        "status": "WIN",
+        "actual": 96,
+        "gradedAt": "2026-12-25T21:17:46.330Z"
       },
       "401909097|H1|H1-TREND-CROSS": {
         "id": "401909097|H1|H1-TREND-CROSS",
@@ -90485,15 +90488,16 @@
           "yUnder": 0.522,
           "bSd": 12.067692405758418
         },
-        "status": "PENDING",
-        "actual": null
+        "status": "WIN",
+        "actual": 96,
+        "gradedAt": "2026-12-25T21:17:46.330Z"
       }
     }
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 8,
-    "eligible": 13,
+    "gamesScanned": 0,
+    "eligible": 11,
     "h1PbpAdded": 0,
     "recorded": 0,
     "missing": [
