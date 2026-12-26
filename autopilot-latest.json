@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-25T21:17:46.330Z",
+  "generatedAt": "2026-12-26T01:45:35.978Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -283,24 +283,24 @@
       "h": "BOS",
       "an": "Miami Heat",
       "hn": "Boston Celtics",
-      "as": 41,
-      "hs": 73,
+      "as": 85,
+      "hs": 131,
       "aq": [
         24,
         17,
-        1,
-        null
+        18,
+        26
       ],
       "hq": [
         33,
         27,
-        13,
-        null
+        33,
+        38
       ],
-      "final": false,
-      "live": true,
+      "final": true,
+      "live": false,
       "phase": 2,
-      "state": "in"
+      "state": "post"
     },
     {
       "id": "401909099",
@@ -310,24 +310,24 @@
       "h": "LAL",
       "an": "Philadelphia 76ers",
       "hn": "Los Angeles Lakers",
-      "as": 0,
-      "hs": 0,
+      "as": 126,
+      "hs": 104,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        26,
+        37,
+        32,
+        31
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        39,
+        22,
+        27,
+        16
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401909100",
@@ -337,24 +337,24 @@
       "h": "MIN",
       "an": "Oklahoma City Thunder",
       "hn": "Minnesota Timberwolves",
-      "as": 0,
-      "hs": 0,
+      "as": 30,
+      "hs": 39,
       "aq": [
-        null,
-        null,
+        26,
+        4,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        35,
+        4,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401909101",
@@ -79900,10 +79900,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 101,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401909098|FG",
@@ -79985,10 +79986,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 216,
+      "y": 0,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401909099|H1",
@@ -80070,10 +80072,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 124,
+      "y": 1,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401909099|FG",
@@ -80155,10 +80158,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 230,
+      "y": 1,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401909100|H1",
@@ -88583,9 +88587,10 @@
         "runs": 20000,
         "registeredAt": "2026-12-24T08:46:05.932Z",
         "phase": "PROSPECTIVE",
-        "status": "PENDING",
-        "actual": null,
-        "margin": null
+        "status": "WIN",
+        "actual": 216,
+        "margin": 11.5,
+        "gradedAt": "2026-12-26T01:45:35.978Z"
       },
       "401909099|FG": {
         "avg": 0.5550999999999999,
@@ -89631,10 +89636,11 @@
         "runs": 20000,
         "registeredAt": "2026-12-24T08:46:05.932Z",
         "phase": "PROSPECTIVE",
-        "status": "PENDING",
-        "actual": null,
-        "margin": null,
-        "type": "BB-NEAR-PROB"
+        "status": "WIN",
+        "actual": 230,
+        "margin": 6.5,
+        "type": "BB-NEAR-PROB",
+        "gradedAt": "2026-12-26T01:45:35.978Z"
       }
     }
   },
@@ -90497,7 +90503,7 @@
   "advanced": {},
   "diagnostics": {
     "gamesScanned": 0,
-    "eligible": 11,
+    "eligible": 9,
     "h1PbpAdded": 0,
     "recorded": 0,
     "missing": [
