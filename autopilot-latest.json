@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-27T20:38:11.371Z",
+  "generatedAt": "2026-12-28T00:17:30.857Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -11893,24 +11893,24 @@
       "h": "HOU",
       "an": "Oklahoma City Thunder",
       "hn": "Houston Rockets",
-      "as": 0,
-      "hs": 0,
+      "as": 119,
+      "hs": 102,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        31,
+        25,
+        32,
+        31
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        27,
+        33,
+        19,
+        23
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910196",
@@ -11920,24 +11920,24 @@
       "h": "CLE",
       "an": "Washington Wizards",
       "hn": "Cleveland Cavaliers",
-      "as": 0,
-      "hs": 0,
+      "as": 52,
+      "hs": 53,
       "aq": [
-        null,
-        null,
+        29,
+        23,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        30,
+        23,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910197",
@@ -11947,24 +11947,24 @@
       "h": "MIA",
       "an": "Charlotte Hornets",
       "hn": "Miami Heat",
-      "as": 0,
-      "hs": 0,
+      "as": 64,
+      "hs": 68,
       "aq": [
-        null,
-        null,
+        27,
+        37,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        38,
+        30,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910198",
@@ -11974,24 +11974,24 @@
       "h": "NY",
       "an": "Brooklyn Nets",
       "hn": "New York Knicks",
-      "as": 0,
-      "hs": 0,
+      "as": 60,
+      "hs": 56,
       "aq": [
-        null,
-        null,
+        36,
+        24,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        29,
+        27,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910199",
@@ -12001,24 +12001,24 @@
       "h": "ORL",
       "an": "Milwaukee Bucks",
       "hn": "Orlando Magic",
-      "as": 0,
-      "hs": 0,
+      "as": 47,
+      "hs": 54,
       "aq": [
-        null,
-        null,
+        24,
+        23,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        31,
+        23,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910200",
@@ -12028,24 +12028,24 @@
       "h": "SAC",
       "an": "Utah Jazz",
       "hn": "Sacramento Kings",
-      "as": 0,
-      "hs": 0,
+      "as": 75,
+      "hs": 60,
       "aq": [
-        null,
-        null,
+        39,
+        36,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        26,
+        34,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910201",
@@ -12055,24 +12055,24 @@
       "h": "DET",
       "an": "Portland Trail Blazers",
       "hn": "Detroit Pistons",
-      "as": 0,
-      "hs": 0,
+      "as": 4,
+      "hs": 6,
       "aq": [
-        null,
+        4,
         null,
         null,
         null
       ],
       "hq": [
-        null,
+        6,
         null,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910202",
@@ -12082,24 +12082,24 @@
       "h": "SA",
       "an": "Atlanta Hawks",
       "hn": "San Antonio Spurs",
-      "as": 0,
-      "hs": 0,
+      "as": 6,
+      "hs": 10,
       "aq": [
-        null,
+        6,
         null,
         null,
         null
       ],
       "hq": [
-        null,
+        10,
         null,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910203",
@@ -82396,10 +82396,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 221,
+      "y": 1,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910196|FG",
@@ -83416,10 +83417,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 116,
+      "y": 1,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910196|H1",
@@ -95642,8 +95644,9 @@
           "yUnder": 0.3248,
           "bSd": 14.593208646404413
         },
-        "status": "PENDING",
-        "actual": null
+        "status": "WIN",
+        "actual": 221,
+        "gradedAt": "2026-12-28T00:17:30.857Z"
       },
       "401910203|FG|FG-CROSS-GAP4": {
         "id": "401910203|FG|FG-CROSS-GAP4",
@@ -95914,9 +95917,9 @@
   "advanced": {},
   "diagnostics": {
     "gamesScanned": 0,
-    "eligible": 15,
+    "eligible": 8,
     "h1PbpAdded": 0,
-    "recorded": 5,
+    "recorded": 0,
     "missing": [
       {
         "gameId": "401910207",
