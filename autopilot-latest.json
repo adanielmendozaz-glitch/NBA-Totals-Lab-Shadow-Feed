@@ -1,7 +1,7 @@
 {
   "schema": "nba-shadow-autopilot/v1",
   "season": "2026-27",
-  "generatedAt": "2026-12-31T09:51:20.651Z",
+  "generatedAt": "2026-12-31T21:51:04.833Z",
   "source": "GitHub Actions",
   "modelVersion": "NBA-1.9-AUTOPILOT-SIX",
   "games": [
@@ -12730,24 +12730,24 @@
       "h": "CHA",
       "an": "San Antonio Spurs",
       "hn": "Charlotte Hornets",
-      "as": 0,
-      "hs": 0,
+      "as": 115,
+      "hs": 93,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        24,
+        31,
+        27,
+        33
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        29,
+        29,
+        14,
+        21
       ],
-      "final": false,
+      "final": true,
       "live": false,
       "phase": 2,
-      "state": "pre"
+      "state": "post"
     },
     {
       "id": "401910227",
@@ -12757,24 +12757,24 @@
       "h": "ATL",
       "an": "Milwaukee Bucks",
       "hn": "Atlanta Hawks",
-      "as": 0,
-      "hs": 0,
+      "as": 80,
+      "hs": 95,
       "aq": [
-        null,
-        null,
-        null,
-        null
+        26,
+        20,
+        34,
+        0
       ],
       "hq": [
-        null,
-        null,
-        null,
-        null
+        31,
+        25,
+        37,
+        2
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910228",
@@ -12784,24 +12784,24 @@
       "h": "CLE",
       "an": "LA Clippers",
       "hn": "Cleveland Cavaliers",
-      "as": 0,
-      "hs": 0,
+      "as": 85,
+      "hs": 101,
       "aq": [
-        null,
-        null,
-        null,
+        24,
+        39,
+        22,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        35,
+        30,
+        36,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910229",
@@ -12811,24 +12811,24 @@
       "h": "IND",
       "an": "Orlando Magic",
       "hn": "Indiana Pacers",
-      "as": 0,
-      "hs": 0,
+      "as": 97,
+      "hs": 72,
       "aq": [
-        null,
-        null,
-        null,
+        32,
+        29,
+        36,
         null
       ],
       "hq": [
-        null,
-        null,
-        null,
+        19,
+        27,
+        26,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910230",
@@ -12838,24 +12838,24 @@
       "h": "MIN",
       "an": "Denver Nuggets",
       "hn": "Minnesota Timberwolves",
-      "as": 0,
-      "hs": 0,
+      "as": 38,
+      "hs": 33,
       "aq": [
-        null,
-        null,
+        32,
+        6,
         null,
         null
       ],
       "hq": [
-        null,
-        null,
+        25,
+        8,
         null,
         null
       ],
       "final": false,
-      "live": false,
+      "live": true,
       "phase": 2,
-      "state": "pre"
+      "state": "in"
     },
     {
       "id": "401910231",
@@ -88538,10 +88538,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 208,
+      "y": 0,
+      "official": true,
+      "result": "LOSS"
     },
     {
       "id": "401910233|FG",
@@ -89218,10 +89219,11 @@
       "simulationsPerMotor": 20000,
       "intelSnapshot": null,
       "officialInjurySnapshot": null,
-      "status": "PENDING",
-      "actual": null,
-      "y": null,
-      "official": true
+      "status": "FINAL",
+      "actual": 113,
+      "y": 1,
+      "official": true,
+      "result": "WIN"
     },
     {
       "id": "401910227|H1",
@@ -99661,9 +99663,10 @@
         "runs": 20000,
         "registeredAt": "2026-12-30T10:38:16.163Z",
         "phase": "PROSPECTIVE",
-        "status": "PENDING",
-        "actual": null,
-        "margin": null
+        "status": "LOSS",
+        "actual": 208,
+        "margin": -8.5,
+        "gradedAt": "2026-12-31T21:51:04.833Z"
       },
       "401910233|FG": {
         "avg": 0.5763,
@@ -104000,10 +104003,10 @@
   },
   "advanced": {},
   "diagnostics": {
-    "gamesScanned": 6,
-    "eligible": 15,
+    "gamesScanned": 0,
+    "eligible": 10,
     "h1PbpAdded": 0,
-    "recorded": 12,
+    "recorded": 0,
     "missing": [
       {
         "gameId": "401910235",
